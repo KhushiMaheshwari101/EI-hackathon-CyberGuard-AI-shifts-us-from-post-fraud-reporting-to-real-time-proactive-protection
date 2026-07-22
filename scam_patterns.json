@@ -1,0 +1,142 @@
+[
+  {
+    "id": "SP001",
+    "pattern_name": "Digital Arrest & Law Enforcement Impersonation",
+    "description": "Scammers pose as Police, CBI, ED, or TRAI officers claiming illegal activity on your Aadhaar or SIM card.",
+    "retrieval_corpus": "cbi officer police cyber crime digital arrest trai aadhaar money laundering supreme court notice skype call stay online stay on video call arrest warrant illegal parcel contraband drugs supreme court investigation",
+    "red_flags": [
+      "Demand to stay on continuous video call (Digital Arrest)",
+      "Fake police badges/warrants shown over Skype/WhatsApp",
+      "Demand for money transfer to 'clear' name or verify account"
+    ],
+    "risk_level": "CRITICAL",
+    "advisory_en": "Disconnect immediately! Government agencies NEVER arrest anyone digitally over video calls. Do not transfer any money. Report to 1930.",
+    "ncrp_category": "Financial Fraud / Impersonation"
+  },
+  {
+    "id": "SP002",
+    "pattern_name": "Fake Courier / Customs Hold (FedEx, DHL, India Post)",
+    "description": "SMS or call stating a package in your name contains drugs, passports, or contraband seized by Customs.",
+    "retrieval_corpus": "fedex dhl customs clearance narcotics illegal package parcel seized customs duty taiwan parcel mumbai customs contraband illegal items airport police tracking number customs fee",
+    "red_flags": [
+      "Unsolicited claim of a package sent in your name",
+      "Threat of police arrest unless clearance fee/bribe is paid via UPI",
+      "Links leading to fake courier tracking sites"
+    ],
+    "risk_level": "HIGH",
+    "advisory_en": "Do not pay any clearance fees. Verify parcel status only on official logistics websites using original tracking IDs. Block the sender.",
+    "ncrp_category": "Online Cyber Fraud"
+  },
+  {
+    "id": "SP003",
+    "pattern_name": "Electricity / Utility Bill Disconnection Threat",
+    "description": "Urgent SMS claiming immediate disconnection of power/gas supply due to unpaid bills, giving an unofficial officer phone number.",
+    "retrieval_corpus": "electricity bill power disconnect electricity officer update bill tonight 9:30 pm power cut eb bill light bill meter disconnect pay bill immediately personal number call officer",
+    "red_flags": [
+      "Tight deadline (e.g., 'disconnection at 9:30 PM tonight')",
+      "Personal 10-digit mobile number provided instead of official portal",
+      "Request to install remote desktop apps (AnyDesk/TeamViewer)"
+    ],
+    "risk_level": "HIGH",
+    "advisory_en": "Ignore the mobile number in the SMS. Check bill status only on your official state electricity app/portal. Never install remote access apps.",
+    "ncrp_category": "Financial Fraud"
+  },
+  {
+    "id": "SP004",
+    "pattern_name": "Part-Time Task & Youtube Rating Scam",
+    "description": "Offers high daily earnings for liking videos or writing reviews, leading to prepaid investment traps.",
+    "retrieval_corpus": "part-time job youtube like earn 3000 daily telegram group prepaid task crypto rating work from home google review task daily payout investment return guaranteed task income",
+    "red_flags": [
+      "Promise of high daily income for trivial tasks (e.g., video likes)",
+      "Small upfront payouts to build fake trust",
+      "Demand to deposit money to unlock higher 'prepaid tasks'"
+    ],
+    "risk_level": "HIGH",
+    "advisory_en": "Stop transferring money immediately. Initial profits are clickbait. Real jobs never demand money from candidates.",
+    "ncrp_category": "Social Media / Job Fraud"
+  },
+  {
+    "id": "SP005",
+    "pattern_name": "Wrong Money Transfer / Fake Payment Screenshot",
+    "description": "Fraudster claims they accidentally sent money to your GPay/PhonePe account and requests an immediate refund.",
+    "retrieval_corpus": "sent by mistake gpay wrong transfer refund my money accidental transfer phonepe reference number check bank sms received fake payment screenshot money sent back urgent hospital refund",
+    "red_flags": [
+      "Pressuring for immediate refund without giving time to verify bank balance",
+      "SMS received from normal mobile numbers rather than bank sender IDs",
+      "Manipulated screenshots showing false credit messages"
+    ],
+    "risk_level": "MEDIUM",
+    "advisory_en": "Do not send money back directly via UPI. Verify actual bank balance through your official banking application, not incoming SMS.",
+    "ncrp_category": "Financial Fraud"
+  },
+  {
+    "id": "SP006",
+    "pattern_name": "Malicious APK Delivery (E-Challan, RTO, Invites)",
+    "description": "User receives a file attachment (.APK) disguised as traffic challan, PM scheme, or wedding invite.",
+    "retrieval_corpus": "apk echallan download app rto fine wedding card pm yojana update kyc app android app install file download link apk file traffic police fine",
+    "red_flags": [
+      "File ending in .apk sent via WhatsApp or SMS",
+      "Prompts to enable 'Install from Unknown Sources'",
+      "Claims to be official government apps delivered outside Google Play Store"
+    ],
+    "risk_level": "CRITICAL",
+    "advisory_en": "DO NOT install or open .APK files sent via chat apps. They steal SMS OTPs in the background. Delete the file instantly.",
+    "ncrp_category": "Malware / Ransomware"
+  },
+  {
+    "id": "SP007",
+    "pattern_name": "Bank Account Suspended / KYC Expiry Fraud",
+    "description": "SMS threatening account suspension or PAN card blocking, directing to a phishing link.",
+    "retrieval_corpus": "kyc update account blocked pan mandatory sbi yono block click link to update netbanking expire hdfc kyc pan update immediate debit card blocked bank portal",
+    "red_flags": [
+      "Shortened links (bit.ly, tinyurl) claiming to be official bank portals",
+      "Urgent threat of account block within 24 hours",
+      "Prompts asking for NetBanking password, PIN, or OTP"
+    ],
+    "risk_level": "HIGH",
+    "advisory_en": "Banks never send SMS links to update KYC. Visit your bank branch or use official net banking directly.",
+    "ncrp_category": "Phishing / Bank Fraud"
+  },
+  {
+    "id": "SP008",
+    "pattern_name": "Family Emergency / WhatsApp Account Impersonation",
+    "description": "Fraudster poses as a family member or friend from a new/hacked number claiming urgent medical emergency.",
+    "retrieval_corpus": "hospital emergency urgent money transfer send otp code in trouble friend needs help lost phone pay hospital bill urgent cash hostel fee relative emergency",
+    "red_flags": [
+      "Urgent demand for funds due to unexpected crisis (accident, arrest, lost wallet)",
+      "Refusal to speak on direct voice call",
+      "Requests to forward verification OTPs"
+    ],
+    "risk_level": "HIGH",
+    "advisory_en": "Always place a direct phone call to your relative's regular number before making any money transfer. Never share OTPs.",
+    "ncrp_category": "Identity Fraud"
+  },
+  {
+    "id": "SP009",
+    "pattern_name": "Instant Pre-Approved Loan / Processing Fee Scam",
+    "description": "Offer of instant, zero-interest loans requiring upfront processing fees.",
+    "retrieval_corpus": "pre-approved loan zero interest loan instant approval processing fee first no cibil required sanctioned 5 lakh low emi instant transfer file charge loan approval fee",
+    "red_flags": [
+      "Guaranteed loan approval without CIBIL or documentation checks",
+      "Demand for upfront processing/GST fees before loan release",
+      "Communication from personal Gmail or WhatsApp handles"
+    ],
+    "risk_level": "MEDIUM",
+    "advisory_en": "Legitimate banks never ask for advance fees before releasing loans. Check if the lender is registered on the RBI portal.",
+    "ncrp_category": "Financial Fraud"
+  },
+  {
+    "id": "SP10",
+    "pattern_name": "Sextortion / Video Call Extortion",
+    "description": "Unsolicited explicit video calls used to record victims and demand blackmail money.",
+    "retrieval_corpus": "video call screenshot viral video leak pay money cyber cell youtube upload threat extortion call police threat nude call recording blackmail pay cash",
+    "red_flags": [
+      "Unsolicited video calls from unknown contacts",
+      "Immediate threats to circulate recordings on social media or to contacts",
+      "Impersonation of Police/YouTube officers calling to enforce extortion"
+    ],
+    "risk_level": "CRITICAL",
+    "advisory_en": "Do NOT pay money. Block the contacts, secure social media profiles, and report immediately to 1930 or local police.",
+    "ncrp_category": "Cyber Extortion"
+  }
+]
